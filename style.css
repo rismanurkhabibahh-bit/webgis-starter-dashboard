@@ -8,7 +8,7 @@
 * { box-sizing: border-box; }
 body { margin: 0; font-family: system-ui, "Segoe UI", Arial, sans-serif; color: var(--warna-teks); background: var(--warna-latar); line-height: 1.5; }
 .kepala { background: var(--warna-utama); color: #fff; padding: 16px 20px; }
-.kepala h1 { margin: 0 0 4px; font-size: 1.35rem; }
+.kepala h1 { margin: 0 0 4px; font-size: 1.35rem; color: #f2b705; }
 .kepala p { margin: 0; font-size: 0.95rem; }
 .kontrol { display: flex; flex-wrap: wrap; gap: 8px 12px; align-items: center; padding: 12px 20px; background: #fff; border-bottom: 1px solid var(--warna-garis); }
 .kontrol label { font-weight: 600; }

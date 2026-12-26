@@ -276,6 +276,10 @@ function pasangPeristiwa() {
     perbaruiSemua();
     peta.setView(PENGATURAN.pusatPeta, PENGATURAN.zoomAwal);
   });
+    // Tombol Home: mengembalikan tampilan peta ke posisi awal.
+  document.getElementById('tombol-home').addEventListener('click', function () {
+    peta.setView(PENGATURAN.pusatPeta, PENGATURAN.zoomAwal);
+  });
   // Klik atau tekan Enter pada baris tabel: peta menuju titiknya.
   const badan = document.querySelector('#tabel tbody');
   function pilihBaris(baris) {
